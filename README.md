@@ -88,7 +88,9 @@
 ###
 
 <h3 align="left">Side Project:</h3>
+<div align="center">
   <a href="https://github.com/tangnatta/LiteNotch" target="_blank">
     <img src="https://github.com/tangnatta/LiteNotch/raw/main/macos/Icon/icon-256.png" height="70" alt="LiteNotch logo"  />
   </a>
+</div>
 
